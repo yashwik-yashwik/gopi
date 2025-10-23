@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RDCMan programVersion="2.93" schemaVersion="3">
+  <file>
+    <credentialsProfiles>
+      <credentialsProfile inherit="None">
+        <profileName scope="Local">vssxp\gopinath</profileName>
+        <userName>gopinath</userName>
+        <password>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAV569PqDZEEWxZ6EtsHmmKgAAAAACAAAAAAAQZgAAAAEAACAAAAB1eBkwtggICFPR4q1HqvHJ2pq01EiVcEwdKcT+CIepkQAAAAAOgAAAAAIAACAAAABwHrHDxHdCAUnLz65d9I6gNru65XOHNvqU3fmLAbpLCTAAAADtbZW1QY2LlzsWfmq0pgktx/5RgNx9s8jAX7/IzeyXXZAIUI8k8denganiEe83ustAAAAAoTXFUScOrftGLv7VYi7I0iDeitdpZ9tJLWXcArSHgI6OGq27HA87JAxXj0cEj4n8jwKE5LKFZmxSE4CMJ0cESQ==</password>
+        <domain>vssxp</domain>
+      </credentialsProfile>
+      <credentialsProfile inherit="None">
+        <profileName scope="Local">VXBLRNBK217\gopinath</profileName>
+        <userName>gopinath</userName>
+        <password>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAV569PqDZEEWxZ6EtsHmmKgAAAAACAAAAAAAQZgAAAAEAACAAAADgYpr5gWBbZApAxVWRQhGYY5Adn+ChZ6jts7pv/SN97AAAAAAOgAAAAAIAACAAAABYuIWO9An0vv5xyHZUnPbn1pxQIKkkGDCLesKPs/SEGTAAAAA89OGux/x5W+gwCW8HQu3q2D2Yi648g8U4GPHFQx3Ki3G8Ii3eyYBpfkxMT1STO69AAAAASdsnl3p3y3lBUSeuXCovT/2r4nOK2zzX3mEdkKKsViT3pRybGcKJi087H1ZTS0E3xvDwE4xHc5cvpcgYCESseQ==</password>
+        <domain>VXBLRNBK217</domain>
+      </credentialsProfile>
+    </credentialsProfiles>
+    <properties>
+      <expanded>True</expanded>
+      <name>mega</name>
+    </properties>
+    <server>
+      <properties>
+        <displayName>vxhelpdesk.vxceed.net</displayName>
+        <name>xphelpdesk-int.vxceed.net</name>
+      </properties>
+      <logonCredentials inherit="None">
+        <profileName scope="File">vssxp\gopinath</profileName>
+      </logonCredentials>
+    </server>
+    <server>
+      <properties>
+        <displayName>mega</displayName>
+        <name>vxhelpdesk.vxceed.net</name>
+      </properties>
+      <logonCredentials inherit="None">
+        <profileName scope="File">vssxp\gopinath</profileName>
+      </logonCredentials>
+    </server>
+  </file>
+  <connected />
+  <favorites />
+  <recentlyUsed />
+</RDCMan>
